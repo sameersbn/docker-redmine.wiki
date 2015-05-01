@@ -17,44 +17,33 @@
 set -e
  
 # HOMEPAGE: http://redminecrm.com/pages/a1-theme
-A1_VERSION=1_1_2
 rm -rf a1
-wget http://redminecrm.com/license_manager/7644/a1-${A1_VERSION}.zip -P /tmp/
-unzip /tmp/a1-${A1_VERSION}.zip
-rm -rf /tmp/a1-${A1_VERSION}.zip
+mkdir -p a1
+wget https://github.com/RCRM/a1/archive/1.1.2.tar.gz -O - | tar -zvxf - --strip=1 -C a1
  
 # HOMEPAGE: http://www.redminecrm.com/pages/coffee-theme
-COFFEE_VERSION=0_0_4
 rm -rf coffee
-wget http://www.redminecrm.com/license_manager/4508/coffee-${COFFEE_VERSION}.zip -P /tmp/
-unzip /tmp/coffee-${COFFEE_VERSION}.zip
-rm -rf /tmp/coffee-${COFFEE_VERSION}.zip
+mkdir -p coffee
+wget https://github.com/RCRM/coffee/archive/0.0.4.tar.gz -O - | tar -zvxf - --strip=1 -C coffee
  
 # HOMEPAGE: http://www.redminecrm.com/pages/redminecrm-theme
-REDMINECRM_VERSION=0_0_2
 rm -rf redminecrm
-wget http://www.redminecrm.com/license_manager/3834/redminecrm-${REDMINECRM_VERSION}.zip -P /tmp/
-unzip /tmp/redminecrm-${REDMINECRM_VERSION}.zip
-rm -rf /tmp/redminecrm-${REDMINECRM_VERSION}.zip
+mkdir -p redminecrm
+wget https://github.com/RCRM/redminecrm/archive/0.0.2.tar.gz -O - | tar -zvxf - --strip=1 -C redminecrm
  
 # HOMEPAGE: http://redminecrm.com/pages/highrise-theme
-HIGHRISE_VERSION=1_1_2
 rm -rf highrise
-wget http://redminecrm.com/license_manager/7646/highrise-${HIGHRISE_VERSION}.zip -P /tmp/
-unzip /tmp/highrise-${HIGHRISE_VERSION}.zip
-rm -rf /tmp/highrise-${HIGHRISE_VERSION}.zip
+mkdir -p highrise
+wget https://github.com/RCRM/highrise/archive/1.1.2.tar.gz -O - | tar -zvxf - --strip=1 -C highrise
  
 # HOMEPAGE: http://www.redminecrm.com/pages/circle-theme
-CIRCLE_THEME_VERSION=1_0_1
 rm -rf circle
-wget http://www.redminecrm.com/license_manager/11619/circle_theme-${CIRCLE_THEME_VERSION}.zip -P /tmp/
-unzip /tmp/circle_theme-${CIRCLE_THEME_VERSION}.zip
-rm -rf /tmp/circle_theme-${CIRCLE_THEME_VERSION}.zip
+mkdir -p circle
+wget https://github.com/RCRM/circle/archive/1.0.2.tar.gz -O - | tar -zvxf - --strip=1 -C circle
  
 # HOMEPAGE: https://github.com/makotokw/redmine-theme-gitmike
-GITMIKE_VERSION=r6
 rm -rf gitmike
 mkdir -p gitmike
-wget -nv https://github.com/makotokw/redmine-theme-gitmike/archive/${GITMIKE_VERSION}.tar.gz -O - | tar -zvxf - --strip=1 -C gitmike
+wget -nv https://github.com/makotokw/redmine-theme-gitmike/archive/r7.tar.gz -O - | tar -zvxf - --strip=1 -C gitmike
 
 </pre>
